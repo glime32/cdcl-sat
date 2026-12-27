@@ -29,6 +29,8 @@ c 0.001 s, 18 conflits, 30 décisions, ...
 
 ## Usage
 
+**Download:** [latest release](https://github.com/glime32/cdcl-sat/releases/latest), built for Linux x86-64.
+
 Sub-commands are French: `reines` = queens, `pigeons` = pigeonhole, `aleatoire` = random, `genere` = generate.
 
 ```

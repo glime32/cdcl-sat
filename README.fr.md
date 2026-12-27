@@ -29,6 +29,8 @@ c 0.001 s, 18 conflits, 30 décisions, ...
 
 ## Utilisation
 
+**Télécharger :** [dernière version](https://github.com/glime32/cdcl-sat/releases/latest), déjà compilé pour Linux x86-64.
+
 ```
 cdcl fichier.cnf              format DIMACS, comme les compétitions SAT (codes de sortie 10 / 20)
 cdcl sudoku GRILLE
